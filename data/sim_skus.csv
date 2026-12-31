@@ -1,0 +1,9 @@
+sku_id,category,latest_cost,max_batch_cost,current_price,market_price,rebate_exempt,min_margin_pct
+SIM-01,Core-Up,18.00,18.50,17.80,21.50,0,0.06
+SIM-02,Core-Up,12.40,12.40,12.60,15.00,0,0.06
+SIM-03,Core-Up,25.00,26.20,25.50,29.80,0,0.05
+SIM-04,Core-Up,9.20,9.50,9.10,11.20,0,0.06
+SIM-05,Markdown,20.00,22.50,26.00,21.80,0,0.04
+SIM-06,Markdown,14.00,14.00,18.50,15.60,0,0.04
+SIM-07,Exempt,30.00,30.00,29.20,29.40,1,0.00
+SIM-08,Hold,16.00,16.00,18.20,18.10,0,0.06

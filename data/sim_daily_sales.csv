@@ -1,0 +1,5 @@
+period,cohort,days,revenue,gross_profit
+pre,treatment,10,240000.00,11520.00
+post,treatment,5,96000.00,6144.00
+pre,control,10,1200000.00,68400.00
+post,control,5,480000.00,26880.00
